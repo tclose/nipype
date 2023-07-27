@@ -591,8 +591,8 @@ class CreateMatrix(BaseInterface):
 
     >>> import nipype.interfaces.cmtk as cmtk
     >>> conmap = cmtk.CreateMatrix()
-    >>> conmap.roi_file = 'fsLUT_aparc+aseg.nii'
-    >>> conmap.tract_file = 'fibers.trk'
+    >>> conmap.inputs.roi_file = 'fsLUT_aparc+aseg.nii'
+    >>> conmap.inputs.tract_file = 'fibers.trk'
     >>> conmap.run()                 # doctest: +SKIP
     """
 

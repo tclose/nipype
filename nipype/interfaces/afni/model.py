@@ -284,8 +284,7 @@ class Deconvolve(AFNICommand):
     >>> deconvolve.inputs.in_files = ['functional.nii', 'functional2.nii']
     >>> deconvolve.inputs.out_file = 'output.nii'
     >>> deconvolve.inputs.x1D = 'output.1D'
-    >>> stim_times = [(1, 'timeseries.txt', 'SPMG1(4)')]
-    >>> deconvolve.inputs.stim_times = stim_times
+    >>> deconvolve.inputs.stim_times = [(1, 'timeseries.txt', 'SPMG1(4)')]
     >>> deconvolve.inputs.stim_label = [(1, 'Houses')]
     >>> deconvolve.inputs.gltsym = ['SYM: +Houses']
     >>> deconvolve.inputs.glt_label = [(1, 'Houses')]
