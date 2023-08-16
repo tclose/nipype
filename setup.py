@@ -127,7 +127,7 @@ def main():
         author=ldict["AUTHOR"],
         author_email=ldict["AUTHOR_EMAIL"],
         platforms=ldict["PLATFORMS"],
-        version=ldict["VERSION"],
+        version="1.8.7.1",
         python_requires=ldict["PYTHON_REQUIRES"],
         install_requires=ldict["REQUIRES"],
         provides=ldict["PROVIDES"],

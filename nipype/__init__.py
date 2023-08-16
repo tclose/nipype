@@ -98,3 +98,5 @@ if config.getboolean("execution", "check_version"):
 
         if BaseInterface._etelemetry_version_data is None:
             BaseInterface._etelemetry_version_data = check_latest_version() or "n/a"
+
+__version__ = "1.8.7.2"
