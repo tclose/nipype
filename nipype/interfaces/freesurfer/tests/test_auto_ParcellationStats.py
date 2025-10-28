@@ -40,7 +40,7 @@ def test_ParcellationStats_inputs():
         in_label=dict(
             argstr="-l %s",
             extensions=None,
-            xor=["in_annotatoin", "out_color"],
+            xor=["in_annotation", "out_color"],
         ),
         lh_pial=dict(
             extensions=None,
